@@ -1,0 +1,54 @@
+# Copyright (C) 2026 Jixo
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Jixo Sports Widgets 1.0.0\n"
+"Report-Msgid-Bugs-To: https://jixo.bot/support\n"
+"POT-Creation-Date: 2026-12-30 22:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Jixo <jixo.bot@outlook.com>\n"
+"X-Domain: jixo-sports-widgets\n"
+
+msgid "Jixo Sports Widgets"
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "Create Widget"
+msgstr ""
+
+msgid "My Widgets"
+msgstr ""
+
+msgid "Connect Account"
+msgstr ""
+
+msgid "Usage & Subscription"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Help & Documentation"
+msgstr ""
+
+msgid "Create Free Account"
+msgstr ""
+
+msgid "Connect Existing Account"
+msgstr ""
+
+msgid "Explore Widget Demos"
+msgstr ""
+
+msgid "One Widget. Every Stage of the Match."
+msgstr ""
+
+msgid "Publish Widget to Block"
+msgstr ""
+
+msgid "Copy Shortcode"
+msgstr ""
