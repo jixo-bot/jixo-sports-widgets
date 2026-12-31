@@ -1,0 +1,104 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "jixo/sports-widget",
+	"version": "1.0.0",
+	"title": "Jixo Sports Widget",
+	"category": "widgets",
+	"icon": "chart-bar",
+	"description": "Embed live UFC & RAF rankings, event rails, fight cards, results, Tale of the Tape, and automatic Match Center widgets.",
+	"keywords": [ "jixo", "sports", "ufc", "raf", "mma", "wrestling", "live scores", "rankings", "match center" ],
+	"textdomain": "jixo-sports-widgets",
+	"supports": {
+		"html": false,
+		"align": [ "left", "center", "right", "wide", "full" ]
+	},
+	"attributes": {
+		"widgetId": {
+			"type": "string",
+			"default": ""
+		},
+		"widgetName": {
+			"type": "string",
+			"default": ""
+		},
+		"sport": {
+			"type": "string",
+			"default": "ufc"
+		},
+		"widgetType": {
+			"type": "string",
+			"default": "ufc-match-center"
+		},
+		"theme": {
+			"type": "string",
+			"default": "dark"
+		},
+		"colorway": {
+			"type": "string",
+			"default": "midnight_blue"
+		},
+		"contentSelectionMode": {
+			"type": "string",
+			"default": "automatic"
+		},
+		"combatEventSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"rafBoutId": {
+			"type": "string",
+			"default": ""
+		},
+		"combatDefaultDivision": {
+			"type": "string",
+			"default": ""
+		},
+		"followAthleteSlug": {
+			"type": "string",
+			"default": ""
+		},
+		"followAthleteName": {
+			"type": "string",
+			"default": ""
+		},
+		"selectedSummaryTitle": {
+			"type": "string",
+			"default": ""
+		},
+		"showCurrentOdds": {
+			"type": "boolean",
+			"default": false
+		},
+		"showPredictions": {
+			"type": "boolean",
+			"default": false
+		},
+		"multiPromoCombined": {
+			"type": "boolean",
+			"default": false
+		},
+		"width": {
+			"type": "string",
+			"default": "100%"
+		},
+		"align": {
+			"type": "string",
+			"default": "center"
+		},
+		"height": {
+			"type": "number",
+			"default": 520
+		},
+		"autoResize": {
+			"type": "boolean",
+			"default": true
+		},
+		"reuseConfirmed": {
+			"type": "boolean",
+			"default": false
+		}
+	},
+	"editorScript": "jixo-sw-block-editor",
+	"render": "file:./render.php"
+}
