@@ -1,0 +1,101 @@
+/* Jixo Sports Widgets — Lightweight Frontend Responsive Container */
+.jixo-sw-embed-wrap {
+	box-sizing: border-box;
+	display: block;
+	position: relative;
+	width: 100%;
+	max-width: 100%;
+	margin: 18px 0;
+	overflow: visible;
+}
+
+.jixo-sw-embed-wrap.jixo-sw-align-center {
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.jixo-sw-embed-wrap.jixo-sw-align-left {
+	margin-left: 0;
+	margin-right: auto;
+}
+
+.jixo-sw-embed-wrap.jixo-sw-align-right {
+	margin-left: auto;
+	margin-right: 0;
+}
+
+.jixo-sw-embed-wrap.jixo-sw-align-wide {
+	width: 100% !important;
+	max-width: 1120px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.jixo-sw-embed-wrap.jixo-sw-align-full {
+	width: 100% !important;
+	max-width: 100%;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.jixo-sw-iframe {
+	display: block;
+	width: 100% !important;
+	max-width: 100% !important;
+	border: 0 !important;
+	border-radius: 16px;
+	background: transparent;
+	overflow: hidden;
+	aspect-ratio: auto !important;
+	transition: height 0.16s ease;
+}
+
+.jixo-sw-notice {
+	padding: 14px 16px;
+	border-radius: 10px;
+	border: 1px solid #cbd5e1;
+	background: #f8fafc;
+	color: #334155;
+	font-size: 13px;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Host-level Matchup Modal Overlay for Smart Event Rails */
+.jixo-sw-modal-backdrop {
+	position: fixed;
+	inset: 0;
+	z-index: 999999;
+	background: rgba(5, 9, 18, 0.78);
+	backdrop-filter: blur(6px);
+	-webkit-backdrop-filter: blur(6px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 16px;
+}
+
+.jixo-sw-modal-card {
+	position: relative;
+	width: min(540px, 94vw);
+	max-height: 92dvh;
+	border-radius: 22px;
+	overflow: hidden;
+	background: #0b1120;
+	box-shadow: 0 28px 80px rgba(0, 0, 0, 0.65);
+}
+
+.jixo-sw-modal-close {
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	z-index: 2;
+	width: 32px;
+	height: 32px;
+	border-radius: 999px;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	background: rgba(15, 23, 42, 0.9);
+	color: #f8fafc;
+	font-size: 18px;
+	line-height: 1;
+	cursor: pointer;
+}
